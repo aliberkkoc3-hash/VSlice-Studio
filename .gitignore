@@ -1,0 +1,53 @@
+# ==========================================
+# PRISM CREW // V-Slice Studio .gitignore
+# ==========================================
+
+# Python Bytecode & Önbellekler
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+develop-eggs/
+
+# Sanal Ortamlar (Virtual Environments)
+venv/
+env/
+ENV/
+.venv/
+
+# PyInstaller Derleme Çıktıları ve Artıkları
+*.spec
+*.exe
+*.manifest
+
+# IDE ve Editör Ayarları
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Geçici Ses & Chart Test Dosyaları (Repo şişmesini önler)
+*.ogg
+*.wav
+*.mp3
+*.fnfc
+ffmpeg.exe
+ffprobe.exe
+ffmpeg_temp/
+*.zip
+
+# Tek Seferlik Geliştirme / Yama Betikleri (Varsa)
+kur_*.py
+fix_*.py
+apply_*.py
+oyun_notalarini_degistir*.py
+prism_crew_*.py
+turkce_yama.py
+vslice_studio_kurulum*.py
