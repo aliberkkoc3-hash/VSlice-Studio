@@ -4,10 +4,7 @@
   <p><strong>Friday Night Funkin' V-Slice (0.8.6+) mod geliştiricileri için tasarlanmış hepsi-bir-arada Chart Ayırıcı, Akıllı Vokal Parçalayıcı ve Görselleştirici Stüdyosu.</strong></p>
 
   <p>
-    <img src="https://shields.io" alt="Python" />
-    <img src="https://shields.io" alt="V-Slice 0.8.6" />
-    <img src="https://shields.io" alt="Prism Crew" />
-    <img src="https://shields.io" alt="Windows" />
+    <code>Python 3.11+</code> • <code>FNF V-Slice 0.8.6</code> • <code>Prism Crew</code> • <code>Windows</code>
   </p>
 </div>
 
