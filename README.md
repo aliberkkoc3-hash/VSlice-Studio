@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="logo.png" alt="Prism Crew V-Slice Studio Logo" width="140" />
+  <img src="icon.ico" alt="Prism Crew V-Slice Studio Logo" width="140" />
   <h1>PRISM CREW // FNF V-Slice Chart & Audio Studio</h1>
   <p><strong>Friday Night Funkin' V-Slice (0.8.6+) mod geliştiricileri için tasarlanmış hepsi-bir-arada Chart Ayırıcı, Akıllı Vokal Parçalayıcı ve Görselleştirici Stüdyosu.</strong></p>
 
